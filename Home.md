@@ -11,8 +11,8 @@ I've never had success installing it :)
 ### Important features:
 - One-click creation of Drupal websites
 - Create websites from a custom template
-- Automatically upgrade Drupal-core when a Critical security hole is published
-- Automatically upgrade modules when a Critical security hole is published
+- Automatically upgrade Drupal-core when a critical security hole is published
+- Automatically upgrade modules when a critical security hole is published
 - Site performance dashboards
 - Security auditing dashboards
 
